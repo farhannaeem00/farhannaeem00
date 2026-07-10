@@ -12,53 +12,61 @@
 
 ## About Me
 
-I'm an AI Engineer who builds real AI products, not just prototypes. I design and deploy systems that use large language models, retrieval pipelines, and autonomous agents to solve real problems — and I take them all the way from idea to a live, working product.
+I am an AI Engineer with a specialization in the design, development, and deployment of production-grade artificial intelligence systems. My expertise spans large language models, retrieval-augmented generation, and autonomous agent architectures, with a consistent focus on translating complex technical concepts into scalable, real-world applications.
 
-- 🎓 BS in Computer Science
-- 📍 Based in Lahore, Pakistan
-- 🧠 Focused on: LLM applications, RAG systems, and agentic AI workflows
-- 🚀 Currently building AI-powered SaaS products used by real users
-- 🤝 Open to AI engineering roles, freelance projects, and collaborations
+| | |
+|---|---|
+| **Education** | BS in Computer Science |
+| **Location** | Lahore, Pakistan |
+| **Areas of Expertise** | LLM Applications · RAG Systems · Agentic AI · Deep Learning |
+| **Current Focus** | Development and deployment of AI-powered SaaS products |
+| **Availability** | Open to AI engineering roles, freelance engagements, and professional collaborations |
 
 ---
 
 ## What I Work On
 
+My work is centered on building and deploying end-to-end AI systems, spanning language model applications, autonomous agents, and the underlying data and training pipelines that support them.
+
 **LLMs & Chatbots**
-I build applications powered by large language models — from Q&A tools to full conversational chatbots that understand context and hold a real conversation.
+I develop applications powered by **large language models (LLMs)**, ranging from Q&A systems to conversational **chatbots** capable of understanding context and sustaining coherent, natural conversations.
 
 **Agentic AI**
-I build AI agents that can reason, plan, and complete multi-step tasks on their own, using LangChain and LangGraph to orchestrate the workflow.
+I design **AI agents** capable of reasoning, planning, and executing multi-step tasks autonomously, using **LangChain** and **LangGraph** to orchestrate complex workflows.
 
 **Retrieval-Augmented Generation (RAG)**
-I build pipelines that let AI models pull accurate answers from custom documents and data, using vector databases like Pinecone and Chroma.
+I build **RAG** pipelines that enable AI models to retrieve accurate, grounded answers from custom documents and data sources, leveraging vector databases such as **Pinecone** and **Chroma**.
+
+**Model Fine-Tuning & Training**
+I fine-tune and train **transformer**-based models for domain-specific tasks, working with encoder and encoder-decoder architectures including **BERT**, **DistilBERT**, and **RoBERTa**, and integrate the resulting models into production web applications.
+
+**Deep Learning & Hyperparameter Tuning**
+I design and train deep learning models using **PyTorch**, working through the full training cycle — architecture selection, loss function design, and **hyperparameter tuning** (learning rate, batch size, epochs, optimizer choice) to improve model accuracy and convergence. I also apply techniques such as regularization and early stopping to reduce overfitting during training.
 
 **Web Scraping for AI**
-I build scrapers that collect and clean real-world data from the web, which then feeds into AI models, chatbots, and RAG pipelines.
+I develop web scraping systems that collect and clean real-world data to support AI models, chatbots, and RAG pipelines, using **Playwright**, **Selenium**, and **BeautifulSoup** to handle both static and dynamically rendered websites.
 
-**Machine Learning & Deep Learning**
-I build and train models using PyTorch and HuggingFace — covering model design, training, evaluation, and deployment.
+**Machine Learning & Model Evaluation**
+I design, train, and evaluate machine learning models using **PyTorch** and **HuggingFace**, covering the complete lifecycle from architecture design and training through evaluation and deployment.
 
 ---
 
 ## Tools I Use
 
-LangChain · LangGraph · HuggingFace · RAG · PyTorch · Groq · Pinecone · Chroma · Python
+**AI & Machine Learning**
+LangChain · LangGraph · HuggingFace · Transformers · BERT · DistilBERT · RoBERTa · RAG · PyTorch · Groq · Pinecone · Chroma
 
----
+**Web Scraping**
+Playwright · Selenium · BeautifulSoup
 
-## GitHub Activity
-
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=farhannaeem00&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&title_color=6366f1&icon_color=6366f1"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=farhannaeem00&layout=compact&theme=tokyonight&hide_border=true&title_color=6366f1"/>
-</div>
+**Languages**
+Python
 
 ---
 
 ## Let's Connect
 
-I'm open to AI engineering roles, freelance projects, and startup collaborations. I typically respond within 24 hours.
+I welcome opportunities in AI engineering roles, freelance engagements, and professional collaborations, and I aim to respond to all inquiries within 24 hours.
 
 [![Email](https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:farhan.naeem874@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/farhan-naeem-297bb1373)
