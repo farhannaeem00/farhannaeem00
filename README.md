@@ -17,7 +17,7 @@ I am an AI Engineer with a specialization in the design, development, and deploy
 | | |
 |---|---|
 | **Education** | BS in Computer Science |
-| **Location** | Lahore, Pakistan |
+| **Location** | Sargodha, Pakistan |
 | **Areas of Expertise** | LLM Applications · RAG Systems · Agentic AI · Deep Learning |
 | **Current Focus** | Development and deployment of AI-powered SaaS products |
 | **Availability** | Open to AI engineering roles, freelance engagements, and professional collaborations |
