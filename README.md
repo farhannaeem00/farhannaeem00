@@ -1,76 +1,80 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=timeAuto&height=260&section=header&text=Farhan%20Naeem&fontSize=74&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=AI%20Engineer%20%E2%80%94%20Building%20LLM%2C%20RAG%20and%20Agentic%20AI%20Systems&descAlignY=63&descSize=13&descColor=dde1e7" width="100%"/>
-
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Farhan%20Naeem-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/farhan-naeem-297bb1373)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:farhan.naeem874@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-farhannaeem00-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/farhannaeem00)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:3B0764,100:7C3AED&height=230&section=header&text=Farhan%20Naeem&fontSize=68&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=AI%20Engineer%20%7C%20Building%20Practical%20AI-Powered%20Systems&descAlignY=60&descSize=16&descColor=E9D5FF" width="100%" />
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/farhan-naeem-297bb1373)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:farhan.naeem874@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/farhannaeem00)
 
 </div>
 
 ---
 
-## About Me
+## About
 
-I am an AI Engineer with a specialization in the design, development, and deployment of production-grade artificial intelligence systems. My expertise spans large language models, retrieval-augmented generation, and autonomous agent architectures, with a consistent focus on translating complex technical concepts into scalable, real-world applications.
+I'm an **AI Engineer** interested in building practical AI-powered applications and intelligent systems. My work and learning focus on **Generative AI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), AI agents, and Python-based backend development**.
 
-| | |
-|---|---|
-| **Education** | BS in Computer Science |
-| **Location** | Sargodha, Pakistan |
-| **Areas of Expertise** | LLM Applications · RAG Systems · Agentic AI · Deep Learning |
-| **Current Focus** | Development and deployment of AI-powered SaaS products |
-| **Availability** | Open to AI engineering roles, freelance engagements, and professional collaborations |
+My software engineering background helps me approach AI as more than a model or prompt: I care about the application, APIs, data flow, integrations, and the experience around the system.
 
----
+- **Focus:** LLM applications, RAG systems, AI agents, and AI application development
+- **Core language:** Python
+- **Backend:** FastAPI, REST APIs
+- **AI ecosystem:** LangChain, LangGraph, Hugging Face, Groq, Ollama
+- **Also work with:** React, Next.js, SQL, PostgreSQL, and MongoDB
+- **Currently exploring:** MCP, agentic workflows, and LLM evaluation
 
-## What I Work On
+## Selected Projects
 
-My work is centered on building and deploying end-to-end AI systems, spanning language model applications, autonomous agents, and the underlying data and training pipelines that support them.
+A few projects that reflect the areas I enjoy building in.
 
-**LLMs & Chatbots**
-I develop applications powered by **large language models (LLMs)**, ranging from Q&A systems to conversational **chatbots** capable of understanding context and sustaining coherent, natural conversations.
+| Project | What it does | Repository |
+|---|---|---|
+| **CypherNex Threat Intelligence** | An AI-assisted threat intelligence and investigation platform combining data ingestion, indicator extraction, relationship analysis, RAG, and evidence-grounded LLM investigation. | [View repository](https://github.com/farhannaeem00/cyphernex-threat-intelligence) |
+| **CodeSentinel** | An AI-powered code security analysis tool that scans GitHub repositories and produces vulnerability findings, risk assessments, and remediation guidance. | [View repository](https://github.com/farhannaeem00/codesentinel) · [Live app](https://codesentinelclient.vercel.app/) |
+| **ContractSense** | An AI-powered contract analysis application that extracts contract content, identifies clauses and risks, and presents review insights. | [View repository](https://github.com/farhannaeem00/contractsense) · [Live app](https://contractsenseclient.vercel.app/) |
+| **NexusIQ** | An AI-powered business intelligence project exploring natural-language data questions, visual analytics, forecasting, and customer churn prediction. | [View repository](https://github.com/farhannaeem00/nexusiq) |
 
-**Agentic AI**
-I design **AI agents** capable of reasoning, planning, and executing multi-step tasks autonomously, using **LangChain** and **LangGraph** to orchestrate complex workflows.
+## Technical Toolkit
 
-**Retrieval-Augmented Generation (RAG)**
-I build **RAG** pipelines that enable AI models to retrieve accurate, grounded answers from custom documents and data sources, leveraging vector databases such as **Pinecone** and **Chroma**.
+<div align="center">
 
-**Model Fine-Tuning & Training**
-I fine-tune and train **transformer**-based models for domain-specific tasks, working with encoder and encoder-decoder architectures including **BERT**, **DistilBERT**, and **RoBERTa**, and integrate the resulting models into production web applications.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Generative AI](https://img.shields.io/badge/Generative_AI-6D28D9?style=flat-square)
+![LLMs](https://img.shields.io/badge/LLMs-7C3AED?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-8B5CF6?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
+![LangGraph](https://img.shields.io/badge/LangGraph-2563EB?style=flat-square)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-111111?style=flat-square)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-**Deep Learning & Hyperparameter Tuning**
-I design and train deep learning models using **PyTorch**, working through the full training cycle — architecture selection, loss function design, and **hyperparameter tuning** (learning rate, batch size, epochs, optimizer choice) to improve model accuracy and convergence. I also apply techniques such as regularization and early stopping to reduce overfitting during training.
+</div>
 
-**Web Scraping for AI**
-I develop web scraping systems that collect and clean real-world data to support AI models, chatbots, and RAG pipelines, using **Playwright**, **Selenium**, and **BeautifulSoup** to handle both static and dynamically rendered websites.
+## What I Enjoy Building
 
-**Machine Learning & Model Evaluation**
-I design, train, and evaluate machine learning models using **PyTorch** and **HuggingFace**, covering the complete lifecycle from architecture design and training through evaluation and deployment.
+- LLM-powered applications and conversational systems
+- RAG pipelines that connect language models with relevant external knowledge
+- AI agents and multi-step workflows
+- Python backends and APIs for AI applications
+- Practical integrations between AI models, data sources, and user-facing products
 
----
+## Connect
 
-## Tools I Use
+I'm always glad to connect with AI engineers, developers, researchers, founders, and people interested in building useful AI systems.
 
-**AI & Machine Learning**
-LangChain · LangGraph · HuggingFace · Transformers · BERT · DistilBERT · RoBERTa · RAG · PyTorch · Groq · Pinecone · Chroma
+- **LinkedIn:** [farhan-naeem-297bb1373](https://www.linkedin.com/in/farhan-naeem-297bb1373)
+- **Email:** [farhan.naeem874@gmail.com](mailto:farhan.naeem874@gmail.com)
+- **GitHub:** [@farhannaeem00](https://github.com/farhannaeem00)
 
-**Web Scraping**
-Playwright · Selenium · BeautifulSoup
+<div align="center">
 
-**Languages**
-Python
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:3B0764,100:090014&height=110&section=footer" width="100%" />
 
----
-
-## Let's Connect
-
-I welcome opportunities in AI engineering roles, freelance engagements, and professional collaborations, and I aim to respond to all inquiries within 24 hours.
-
-[![Email](https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:farhan.naeem874@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/farhan-naeem-297bb1373)
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=timeAuto&height=130&section=footer&animation=twinkling" width="100%"/>
+</div>
